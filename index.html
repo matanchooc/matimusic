@@ -86,5 +86,6 @@ footer{border-top:1px solid var(--line);text-align:center;padding:34px 22px;colo
 <script>
 document.querySelectorAll('.yt').forEach(function(el){el.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.dataset.id+'?autoplay=1';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;border-radius:14px';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;el.replaceWith(f);});});
 </script>
+<a href="#" aria-label="Back to top" style="position:fixed;bottom:22px;right:22px;width:46px;height:46px;border-radius:50%;background:#b97a1e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:20">↑</a>
 </body>
 </html>
